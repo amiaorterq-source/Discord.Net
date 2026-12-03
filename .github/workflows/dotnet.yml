@@ -1,4 +1,4 @@
-name: Dotnet Build
+name: vox bot
 
 on:
     push:
